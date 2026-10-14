@@ -2332,6 +2332,35 @@
       "id": "delegation",
       "added": "2026-10-07",
       "audioUrl": "audio/delegation.mp3"
+    },
+    {
+      "word": "prevalent",
+      "pos": "adj.",
+      "ipa": "/ˈprɛvələnt/",
+      "meaning": "널리 퍼진, 만연한, (특정 시기·장소에서) 흔히 나타나는·우세한",
+      "example": "Antibiotic resistance is becoming increasingly prevalent in hospital settings.",
+      "exampleKo": "항생제 내성이 병원 환경에서 점점 더 만연해지고 있다.",
+      "detail": [
+        {
+          "h": "유의어·뉘앙스",
+          "t": "common=가장 중립적으로 자주 있음 / widespread=지리적·공간적으로 넓게 퍼진 데 초점 / rampant=부정적인 것이 걷잡을 수 없이 퍼진(범죄·질병) / rife=주로 나쁜 것이 가득한(서술적 보어로 ~ with) / predominant=여럿 중 가장 우세·지배적인. prevalent는 '지금 이 시기·집단에서 흔하다'는 빈도+우세의 뉘앙스. 반의어는 rare, scarce, uncommon."
+        },
+        {
+          "h": "어원",
+          "t": "라틴어 praevalere에서. prae-(before, 앞서) + valere(to be strong, 힘이 세다) → '앞서 강하다, 우세하다'. 같은 valere 뿌리: prevail(이기다·널리 퍼지다), valid(유효한), value(가치), valiant(용감한), convalesce(회복하다)."
+        },
+        {
+          "h": "활용",
+          "t": "연어: widely/highly/increasingly prevalent, prevalent among ~(~사이에 흔한), prevalent in ~(~에서 흔한), become prevalent. 역학·의학에서 prevalence(유병률)는 특정 시점 인구 중 질병 보유 비율을 뜻하며, incidence(발생률, 새로 생기는 비율)와 구분되는 핵심 지표다."
+        },
+        {
+          "h": "헷갈림·구분",
+          "t": "prevalent(흔한) vs prevailing(우세한·지배적인): prevailing은 '현재 지배적인 하나'(prevailing wind 탁월풍, prevailing opinion 지배적 의견)에 가깝고, prevalent는 '여기저기 흔한 빈도'에 가깝다. 둘 다 동사 prevail에서 나왔다."
+        }
+      ],
+      "id": "prevalent",
+      "added": "2026-10-15",
+      "audioUrl": "audio/prevalent.mp3"
     }
   ]
 }
