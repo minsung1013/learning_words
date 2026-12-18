@@ -2390,6 +2390,35 @@
       "id": "reminiscent",
       "added": "2026-12-18",
       "audioUrl": "audio/reminiscent.mp3"
+    },
+    {
+      "word": "susceptible",
+      "pos": "adj.",
+      "ipa": "/səˈsɛptəbl/",
+      "meaning": "(susceptible to ~) ~에 취약한, ~에 걸리기/영향받기 쉬운; (susceptible of ~) ~의 여지가 있는(격식)",
+      "example": "Elderly patients are more susceptible to infection after surgery.",
+      "exampleKo": "고령 환자는 수술 후 감염에 더 취약하다.",
+      "detail": [
+        {
+          "h": "유의어·뉘앙스",
+          "t": "vulnerable(to)=공격·피해에 무방비로 노출된(가장 강하고 일반적), prone(to)=어떤 경향·성향을 타고난(accident-prone처럼 반복성 암시), liable(to)=~하기 쉬운/법적 책임이 있는(부정적·격식), sensitive(to)=민감하게 반응하는(중립, 자극 반응). 반의어: immune(to)=면역이 있는/영향 안 받는, resistant(to)=저항력 있는. susceptible은 '방어력이 약해 쉽게 당한다'는 수동적 취약성 뉘앙스."
+        },
+        {
+          "h": "어원",
+          "t": "라틴어 suscipere(=아래에서 받아들이다, 떠맡다)의 과거분사 susceptus에서. sub-(아래) + capere(잡다, 취하다 = take). 같은 capere 뿌리 동원어: capture(붙잡다), accept(받아들이다), receive(받다), capable(~할 수 있는), concept(개념)."
+        },
+        {
+          "h": "활용",
+          "t": "핵심 패턴은 'be susceptible to + 명사'(질병·설득·압력·오류 등). 예: susceptible to disease / to flattery / to criticism / to manipulation. 논문·통계에서 'susceptible to bias'(편향에 취약한), 역학에서 'susceptible population/host'(감수성 집단·숙주 = 감염 가능한 개체군). 명사형 susceptibility(감수성·민감도)도 자주 등장."
+        },
+        {
+          "h": "헷갈림·구분",
+          "t": "전치사 주의: 사람·대상이 '~에 취약'하면 to, '~의 여지가 있다'(증명·해석 가능)는 격식 of. 발음 함정: 첫 음절은 '서스'가 아니라 /sə/(약하게), c는 /s/로 '서셉터블'. susceptible(취약한)과 수용성의 receptive(잘 받아들이는, 긍정적)는 뿌리는 같아도 어감이 반대에 가까움."
+        }
+      ],
+      "id": "susceptible",
+      "added": "2026-12-18",
+      "audioUrl": "audio/susceptible.mp3"
     }
   ]
 }
